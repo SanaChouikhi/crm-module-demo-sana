@@ -77,6 +77,14 @@ crm-module-demo/
 │   └── lib/                                # client API, types
 └── DECISIONS.md
 ```
+## Tests
+
+\`\`\`bash
+cd backend
+npm run test
+\`\`\`
+
+9 tests unitaires couvrent la règle métier "à problème" (en retard / stagnante) et le CRUD de base.
 
 ## Endpoints principaux
 
